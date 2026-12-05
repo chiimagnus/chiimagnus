@@ -19,7 +19,7 @@ A local-first web clipper for AI chats, articles, and videos, with browser exten
 - Spatial & games: [HappyPianist](https://github.com/chiimagnus/HappyPianist): piano practice on Apple Vision Pro.
 
 <details>
-<summary>Earlier projects and experiments (7)</summary>
+<summary>Earlier projects and experiments (8)</summary>
 
 - **Knowledge & reading:** [logseq-AIsearch](https://github.com/chiimagnus/logseq-AIsearch) (Logseq AI search), [Vniverse](https://github.com/chiimagnus/Vniverse) (document reader with narration), [StreamVoice](https://github.com/chiimagnus/StreamVoice) (streaming speech synthesis).
 - **Creative tools:** [LihuaCat](https://github.com/chiimagnus/LihuaCat) (photo-to-video CLI), [FrameWeavers](https://github.com/chiimagnus/FrameWeavers) (illustrated stories; front-end contribution).
