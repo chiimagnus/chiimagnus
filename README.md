@@ -1,6 +1,6 @@
 ![Typing SVG](https://readme-typing-svg.demolab.com/?lines=Hey,+There!+👋+I'm+𝓒𝓱𝓲𝓲+𝓜𝓪𝓰𝓷𝓾𝓼)
 
-I build native apps and tools for AI, macOS, and spatial computing.
+I build native apps and tools for AI, macOS, VisionOS and spatial computing.
 
 ## Main projects
 
