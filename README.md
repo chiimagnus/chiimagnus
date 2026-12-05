@@ -12,11 +12,13 @@ A native AI IDE for macOS, bringing terminals, code editing, Git, and browsing i
 
 A local-first web clipper for AI chats, articles, and videos, with browser extensions and CLI automation.
 
+### [HappyPianist](https://github.com/chiimagnus/HappyPianist)
+
+A piano practice on Apple Vision Pro.
+
 ## Also building
 
 - Apple tools: [AppleBooksCLI](https://github.com/chiimagnus/AppleBooksCLI) Native Apple Books CLI for macOS; [Roamer](https://github.com/chiimagnus/Roamer): visionOS Simulator CLI; [AppleMapsCLI](https://github.com/chiimagnus/AppleMapsCLI): multi-stop routing fork.
-
-- Spatial & games: [HappyPianist](https://github.com/chiimagnus/HappyPianist): piano practice on Apple Vision Pro.
 
 <details>
 <summary>Earlier projects and experiments (8)</summary>
